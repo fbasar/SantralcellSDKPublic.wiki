@@ -39,3 +39,21 @@ c:\ext\status klasörü içinde 100.json, 101.json, 102.json şekilde dosyaları
    "command":"status"
 }
 ```
+
+* subCommand -> Son dahili bilgisinin niçin güncellendiğini belirtir.
+```
+    ChangeRegister -> Register bilgisi gelmiştir
+    CallStart -> Arama başlatılmıştır
+    CallEnd -> Arama sonlandırılmıştır
+    CallChangeStatus -> Arama bilgisinde değişiklik meydana gelmiştir (Örn: Cevaplandı, Çalmaya başlandı vb.)
+```
+
+* internalId -> Agent (Dahili bilgisine özel id'dir)
+* phoneNumber -> Dahilinin telefon numarasıdır.
+* failedCounter -> Yanlış kullanıcı girişi yapmaya çalıştığında artar (Gün sonunda sıfırlanır)
+* registerCounter -> Dahilinin sisteme kayıt olma sayısını belirtir. (Gün sonunda sıfırlanır)
+* unregisterCounter -> Dahilinin sistemden kopma sayısını belirtir. (Gün sonunda sıfırlanır)
+* internalConnectionStatusList -> Telefon numarasına bağlı dahili sayısını ve dahilinin özelliklerini belirtir. Array tipindedir.
+* internalDetails -> Telefon üzerinden yapılan ve gelen arama bilgilerinin bulunduğu bölgedir. Array tipindedir.
+* command -> Son gönderilen komut tipi bilgisidir.
+ 
