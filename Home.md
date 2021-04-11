@@ -19,16 +19,16 @@ Santralcell SDK uygulamasının ayaları uygulamanın bulunduğu dizin altında 
 }
 
 ```
-###Url Açıklama
+### Url Açıklama
 Kullanmakta olduğunuz santralcell sunucusunun url'sini belirtmektedir. Santralcell bulut yapısını kullanıyorsanız http://santral.santralcell.com olabileceği gibi kendinize özel kurulan bir santralcell sunucusunun da urlsini yazabilirsiniz.
 
-###UserName ve Password Açıklama
+### UserName ve Password Açıklama
 Santralcell'e kullanıcı girişi yapmak için kullandığınız bilgilerdir.
 
-###SaveType
+### SaveType
 Santralcell üzerinden dahililerin telefonlarına ait gelen bilgilerin ne şekilde kaydedileceğini belirleyen tiptir. 
 Tipler :
 * file
 
-###SavePath
+### SavePath
 SaveType eğer file yazılırsa SavePath özelliği aktive olmaktadır. SavePath özelliği dahililere ait telefonların durumlarının hangi klasöre yazılacağını belirlemektedir. Daha detaylı bilgi için <a href="">tıklayınız</a>.
