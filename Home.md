@@ -31,4 +31,4 @@ Tipler :
 * file
 
 ### SavePath
-SaveType eğer file yazılırsa SavePath özelliği aktive olmaktadır. SavePath özelliği dahililere ait telefonların durumlarının hangi klasöre yazılacağını belirlemektedir. Daha detaylı bilgi için <a href="">tıklayınız</a>.
+SaveType eğer file yazılırsa SavePath özelliği aktive olmaktadır. SavePath özelliği dahililere ait telefonların durumlarının hangi klasöre yazılacağını belirlemektedir. Daha detaylı bilgi için <a href="https://github.com/fbasar/SantralcellSDKPublic/wiki/SavePath-Detaylar%C4%B1">tıklayınız</a>.
