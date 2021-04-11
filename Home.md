@@ -13,8 +13,8 @@ Santralcell SDK uygulamasının ayaları uygulamanın bulunduğu dizin altında 
     "Url": "http://santral.santralcell.com",
     "UserName": "xxx",
     "Password": "xxx",
-	"SaveType": "file",
-	"SavePath": "C:\\ext\\status"
+    "SaveType": "file",
+    "SavePath": "C:\\ext\\status"
   }
 }
 
