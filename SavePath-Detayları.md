@@ -36,4 +36,5 @@ c:\ext\status klasörü içinde 100.json, 101.json, 102.json şekilde dosyaları
 }],
 "internalDetails":[],
 "command":"status"
-}```
+}
+```
