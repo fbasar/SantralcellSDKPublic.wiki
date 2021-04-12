@@ -66,4 +66,29 @@ c:\ext\status klasörü içinde 100.json, 101.json, 102.json şekilde dosyaları
 * internalConnectionStatusList -> Telefon numarasına bağlı dahili sayısını ve dahilinin özelliklerini belirtir. Array tipindedir.
 * internalDetails -> Telefon üzerinden yapılan ve gelen arama bilgilerinin bulunduğu bölgedir. Array tipindedir.
 * command -> Son gönderilen komut tipi bilgisidir.
- 
+
+
+# internalDetails
+Telefon üzerinden yapılan ve gelen arama bilgilerinin bulunduğu bölgedir. Array tipindedir.
+Array içinde gelen object örneği.
+```
+{ 
+  internalCall:true,
+  callStatusType:"RINGING",
+  callStatusChangeTime:1618108401257,
+  callPhoneNumber:101,
+  callExternalPhoneNumber:'05554443322',
+  answerTime:1618108401257
+}
+```
+
+* internalCall -> Dahili araması olup olmadığı bilgisidir.
+* callStatusType -> Aramanın durumunu gösterir. Bu tipler INVITE, RINGING, ANSWERED, CLOSED 
+                    INVITE : Çağrı başlatıldı
+                    RINGING : Çalmaya başladı
+                    ANSWERED : Çağrı cevaplandı
+                    CLOSED : Çağrı bitirildi.
+* callStatusChangeTime -> Çağrı arama durumları arasındaki değişimlerde değiştirildiği zaman bilgisi
+* callPhoneNumber -> Dahili aramalarında dahili numarasını verir
+* callExternalPhoneNumber -> Gelen ve giden aramanın numarasını belirtir. Sadece dışarıyı aramalarda doldurulur.
+* answerTime -> Çağrının cevaplandığı zaman bilgisini verir. Sadece cevaplandığında doldurulur.  
