@@ -68,7 +68,7 @@ c:\ext\status klasörü içinde 100.json, 101.json, 102.json şekilde dosyaları
 * command -> Son gönderilen komut tipi bilgisidir.
 
 
-# internalDetails
+## internalDetails
 Telefon üzerinden yapılan ve gelen arama bilgilerinin bulunduğu bölgedir. Array tipindedir.
 Array içinde gelen object örneği.
 ```
