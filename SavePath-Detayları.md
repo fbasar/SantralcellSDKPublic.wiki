@@ -35,7 +35,17 @@ c:\ext\status klasörü içinde 100.json, 101.json, 102.json şekilde dosyaları
             "expireTime":1618108701257,
             "updateTime":1618108401257
     }],
-   "internalDetails":[],
+   "internalDetails":[
+            { 
+             start:true,
+             internalCall:true,
+             callStatusType:"RING",
+             callStatusChangeTime:1618108401257,
+             callPhoneNumber:101,
+             callExternalPhoneNumber:'05554443322',
+             answerTime:1618108401257
+             }
+   ],
    "command":"status"
 }
 ```
