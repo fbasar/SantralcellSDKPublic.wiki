@@ -30,5 +30,10 @@ Santralcell üzerinden dahililerin telefonlarına ait gelen bilgilerin ne şekil
 Tipler :
 * file
 
+Dosya olarak yazılan durum bilgilerinin okunması için gerekli örnek dosyaları aşağıdadır. 
+
+c# için örnek kodlara https://gist.github.com/fbasar/485a16a046147d10abb4b4f256ca8453 adresinden ulaşabilirsiniz.
+java için örnek kodlar https://github.com/fbasar/FileWatcher adresinden ulaşabilirsiniz.
+
 ### SavePath
 SaveType eğer file yazılırsa SavePath özelliği aktive olmaktadır. SavePath özelliği dahililere ait telefonların durumlarının hangi klasöre yazılacağını belirlemektedir. Daha detaylı bilgi için <a href="https://github.com/fbasar/SantralcellSDKPublic/wiki/SavePath-Detaylar%C4%B1">tıklayınız</a>.
