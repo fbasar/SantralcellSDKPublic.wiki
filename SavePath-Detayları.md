@@ -89,6 +89,6 @@ Array içinde gelen object örneği.
                     **ANSWERED** : Çağrı cevaplandı<br>
                     **CLOSED** : Çağrı bitirildi.<br>
 * callStatusChangeTime -> Çağrı arama durumları arasındaki değişimlerde değiştirildiği zaman bilgisi
-* callPhoneNumber -> Dahili aramalarında dahili numarasını verir
+* callPhoneNumber -> Dahili aramalarında dahili numarasını verir. Dahili araması değilse 0 yazılır.
 * callExternalPhoneNumber -> Gelen ve giden aramanın numarasını belirtir. Sadece dışarıyı aramalarda doldurulur.
 * answerTime -> Çağrının cevaplandığı zaman bilgisini verir. Sadece cevaplandığında doldurulur.  
