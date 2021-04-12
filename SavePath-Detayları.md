@@ -84,10 +84,10 @@ Array içinde gelen object örneği.
 
 * internalCall -> Dahili araması olup olmadığı bilgisidir.
 * callStatusType -> Aramanın durumunu gösterir. Bu tipler **INVITE, RINGING, ANSWERED, CLOSED** <br>
-                    INVITE : Çağrı başlatıldı<br>
-                    RINGING : Çalmaya başladı<br>
-                    ANSWERED : Çağrı cevaplandı<br>
-                    CLOSED : Çağrı bitirildi.<br>
+                    **INVITE** : Çağrı başlatıldı<br>
+                    **RINGING** : Çalmaya başladı<br>
+                    **ANSWERED** : Çağrı cevaplandı<br>
+                    **CLOSED** : Çağrı bitirildi.<br>
 * callStatusChangeTime -> Çağrı arama durumları arasındaki değişimlerde değiştirildiği zaman bilgisi
 * callPhoneNumber -> Dahili aramalarında dahili numarasını verir
 * callExternalPhoneNumber -> Gelen ve giden aramanın numarasını belirtir. Sadece dışarıyı aramalarda doldurulur.
