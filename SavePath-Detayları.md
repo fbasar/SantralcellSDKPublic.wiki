@@ -73,6 +73,7 @@ Telefon üzerinden yapılan ve gelen arama bilgilerinin bulunduğu bölgedir. Ar
 Array içinde gelen object örneği.
 ```
 { 
+  start: true,
   internalCall:true,
   callStatusType:"RINGING",
   callStatusChangeTime:1618108401257,
@@ -82,6 +83,7 @@ Array içinde gelen object örneği.
 }
 ```
 
+* start -> true ise dahili arama yapıyor demektir, false ise dışarıdan gelen arama bilgisidir.
 * internalCall -> Dahili araması olup olmadığı bilgisidir.
 * callStatusType -> Aramanın durumunu gösterir. Bu tipler **INVITE, RINGING, ANSWERED, CLOSED** <br>
                     **INVITE** : Çağrı başlatıldı<br>
